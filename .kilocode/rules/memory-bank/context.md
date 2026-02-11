@@ -14,6 +14,7 @@ The template is fully implemented with all core sections working. It's ready for
 - [x] Content centralized in constants.ts
 - [x] Responsive design for all breakpoints
 - [x] Icon mapping system for easy customization
+- [x] Changed main color from purple to #F9F852 for Kilo branding
 
 ## Sections Implemented
 
@@ -52,11 +53,11 @@ Edit `src/lib/constants.ts`:
 
 ### To change colors:
 
-The primary color is `indigo`. Search and replace in components:
+The primary color is `#F9F852` (yellow). Search and replace in components:
 
-- `indigo-600` → your primary color
-- `indigo-500`, `indigo-700` → adjust shades
-- `purple-` → accent color adjustments
+- `#F9F852` → your primary color
+- `#e5e248` → hover state (slightly darker yellow)
+- `rose-600` → accent color (still used in gradients)
 
 ### To add/remove sections:
 
@@ -91,3 +92,9 @@ Edit `src/app/page.tsx`:
 - [ ] Add more section variants
 - [ ] Add form submission handling
 - [ ] Add real logo images
+
+## Session History
+
+| Date | Description |
+| ---- | ----------- |
+| 2026-02-11 | Changed primary color theme from purple to yellow (#F9F852) across all components |
