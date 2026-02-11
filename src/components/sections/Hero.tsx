@@ -9,16 +9,16 @@ export function Hero() {
   return (
     <section className="pt-32 pb-20 bg-[#0a0a0a] relative overflow-hidden">
       {/* Background gradient effect */}
-      <div className="absolute inset-0 bg-gradient-to-br from-purple-900/20 via-[#0a0a0a] to-rose-900/10" />
-      <div className="absolute top-20 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-purple-600/10 rounded-full blur-3xl" />
+      <div className="absolute inset-0 bg-gradient-to-br from-[#F9F852]/20 via-[#0a0a0a] to-rose-900/10" />
+      <div className="absolute top-20 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-[#F9F852]/10 rounded-full blur-3xl" />
       
       <Container className="relative">
         <div className="max-w-4xl mx-auto text-center">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 bg-purple-500/10 border border-purple-500/20 text-purple-400 rounded-full text-sm font-medium mb-8">
+          <div className="inline-flex items-center gap-2 px-4 py-2 bg-[#F9F852]/10 border border-[#F9F852]/20 text-[#F9F852] rounded-full text-sm font-medium mb-8">
             <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-purple-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-purple-500"></span>
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#F9F852] opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-[#F9F852]"></span>
             </span>
             Now in public beta — Join 10,000+ developers
           </div>
@@ -58,7 +58,7 @@ export function Hero() {
             <div className="relative">
               {/* Soft shadow underneath */}
               <div
-                className="absolute -inset-4 bg-gradient-to-b from-purple-500/10 via-purple-500/5 to-transparent rounded-3xl blur-2xl"
+                className="absolute -inset-4 bg-gradient-to-b from-[#F9F852]/10 via-[#F9F852]/5 to-transparent rounded-3xl blur-2xl"
                 aria-hidden="true"
               />
 

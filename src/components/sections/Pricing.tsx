@@ -21,14 +21,14 @@ export function Pricing() {
               key={plan.name}
               className={`relative rounded-2xl p-8 ${
                 plan.highlighted
-                  ? "bg-purple-600 text-white ring-4 ring-purple-600 ring-offset-4 ring-offset-[#0a0a0a]"
+                  ? "bg-[#F9F852] text-black ring-4 ring-[#F9F852] ring-offset-4 ring-offset-[#0a0a0a]"
                   : "bg-[#111] border border-gray-800"
               }`}
             >
               {/* Popular Badge */}
               {plan.highlighted && (
                 <div className="absolute -top-4 left-1/2 -translate-x-1/2">
-                  <span className="bg-white text-purple-600 text-sm font-semibold px-4 py-1 rounded-full">
+                  <span className="bg-white text-black text-sm font-semibold px-4 py-1 rounded-full">
                     Most Popular
                   </span>
                 </div>
@@ -54,7 +54,7 @@ export function Pricing() {
                   {plan.period && (
                     <span
                       className={`text-lg ${
-                        plan.highlighted ? "text-purple-200" : "text-gray-400"
+                        plan.highlighted ? "text-black/50" : "text-gray-400"
                       }`}
                     >
                       /{plan.period}
@@ -63,7 +63,7 @@ export function Pricing() {
                 </div>
                 <p
                   className={`mt-2 text-sm ${
-                    plan.highlighted ? "text-purple-200" : "text-gray-400"
+                    plan.highlighted ? "text-black/50" : "text-gray-400"
                   }`}
                 >
                   {plan.description}
@@ -76,12 +76,12 @@ export function Pricing() {
                   <li key={feature} className="flex items-start gap-3">
                     <div
                       className={`mt-0.5 w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 ${
-                        plan.highlighted ? "bg-white" : "bg-purple-500"
+                        plan.highlighted ? "bg-black" : "bg-[#F9F852]"
                       }`}
                     >
                       <Check
                         className={`w-3 h-3 ${
-                          plan.highlighted ? "text-purple-600" : "text-white"
+                          plan.highlighted ? "text-[#F9F852]" : "text-black"
                         }`}
                       />
                     </div>

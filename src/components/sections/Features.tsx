@@ -20,8 +20,8 @@ export function Features() {
             const Icon = getIcon(feature.icon);
             return (
               <Card key={feature.title} hover className="bg-[#111] border border-gray-800">
-                <div className="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center mb-4">
-                  <Icon className="w-6 h-6 text-purple-500" />
+                <div className="w-12 h-12 bg-[#F9F852]/10 rounded-xl flex items-center justify-center mb-4">
+                  <Icon className="w-6 h-6 text-[#F9F852]" />
                 </div>
                 <h3 className="text-xl font-semibold text-white mb-2">
                   {feature.title}
