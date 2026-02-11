@@ -61,7 +61,7 @@ export function FAQ() {
             Still have questions?{" "}
             <a
               href="#"
-              className="text-purple-500 font-semibold hover:text-purple-400 transition-colors"
+              className="text-[#F9F852] font-semibold hover:text-[#e5e248] transition-colors"
             >
               Contact our support team
             </a>

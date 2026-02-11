@@ -19,8 +19,8 @@ export function Testimonials() {
           {testimonials.map((testimonial) => (
             <Card key={testimonial.author} className="relative bg-[#111] border border-gray-800">
               {/* Quote Icon */}
-              <div className="absolute -top-3 -left-3 w-10 h-10 bg-purple-500/10 rounded-full flex items-center justify-center">
-                <Quote className="w-5 h-5 text-purple-500" />
+              <div className="absolute -top-3 -left-3 w-10 h-10 bg-[#F9F852]/10 rounded-full flex items-center justify-center">
+                <Quote className="w-5 h-5 text-[#F9F852]" />
               </div>
 
               {/* Stars */}
@@ -40,7 +40,7 @@ export function Testimonials() {
 
               {/* Author */}
               <div className="flex items-center gap-3 pt-4 border-t border-gray-800">
-                <div className="w-12 h-12 bg-gradient-to-br from-purple-500 to-rose-500 rounded-full flex items-center justify-center text-white font-semibold">
+                <div className="w-12 h-12 bg-gradient-to-br from-[#F9F852] to-rose-500 rounded-full flex items-center justify-center text-black font-semibold">
                   {testimonial.avatar}
                 </div>
                 <div>
