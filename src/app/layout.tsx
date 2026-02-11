@@ -8,32 +8,33 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "LaunchPad - Launch Your Startup in Days, Not Months",
+  title: "KiloCodist - Code directly from Todoist",
   description:
-    "The all-in-one platform to launch, grow, and scale your startup faster than ever. Join 5,000+ founders building the future.",
+    "Turn your Todoist tasks into code. The AI-powered coding assistant that integrates directly with your development workflow.",
   keywords: [
-    "startup",
-    "saas",
-    "launch",
-    "growth",
-    "platform",
-    "business",
-    "entrepreneurs",
+    "todoist",
+    "coding",
+    "ai",
+    "developer tools",
+    "vs code",
+    "jetbrains",
+    "productivity",
+    "task management",
   ],
-  authors: [{ name: "LaunchPad" }],
+  authors: [{ name: "KiloCodist" }],
   openGraph: {
-    title: "LaunchPad - Launch Your Startup in Days, Not Months",
+    title: "KiloCodist - Code directly from Todoist",
     description:
-      "The all-in-one platform to launch, grow, and scale your startup faster than ever.",
+      "Turn your Todoist tasks into code. The AI-powered coding assistant that integrates directly with your development workflow.",
     type: "website",
     locale: "en_US",
-    siteName: "LaunchPad",
+    siteName: "KiloCodist",
   },
   twitter: {
     card: "summary_large_image",
-    title: "LaunchPad - Launch Your Startup in Days, Not Months",
+    title: "KiloCodist - Code directly from Todoist",
     description:
-      "The all-in-one platform to launch, grow, and scale your startup faster than ever.",
+      "Turn your Todoist tasks into code. The AI-powered coding assistant that integrates directly with your development workflow.",
   },
   robots: {
     index: true,
@@ -47,8 +48,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
-      <body className={`${inter.variable} font-sans antialiased`}>
+    <html lang="en" className="scroll-smooth dark">
+      <body className={`${inter.variable} font-sans antialiased bg-[#0a0a0a] text-white`}>
         {children}
       </body>
     </html>

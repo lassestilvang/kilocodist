@@ -9,7 +9,7 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-gray-900 text-gray-300">
+    <footer className="bg-[#0a0a0a] text-gray-400 border-t border-gray-800">
       <Container className="py-16">
         <div className="grid grid-cols-2 md:grid-cols-5 gap-8">
           {/* Brand Column */}
@@ -17,7 +17,7 @@ export function Footer() {
             <div className="mb-4">
               <Logo variant="light" />
             </div>
-            <p className="text-gray-400 text-sm mb-6">
+            <p className="text-gray-500 text-sm mb-6">
               {siteConfig.description}
             </p>
             <div className="flex gap-4">
@@ -27,7 +27,7 @@ export function Footer() {
                   <Link
                     key={social.name}
                     href={social.href}
-                    className="text-gray-400 hover:text-white transition-colors"
+                    className="text-gray-500 hover:text-white transition-colors"
                   >
                     <Icon size={20} />
                   </Link>
@@ -45,7 +45,7 @@ export function Footer() {
 
         {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-gray-800">
-          <p className="text-gray-400 text-sm text-center">
+          <p className="text-gray-500 text-sm text-center">
             © {currentYear} {siteConfig.name}. All rights reserved.
           </p>
         </div>

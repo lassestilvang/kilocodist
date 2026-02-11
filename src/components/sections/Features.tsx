@@ -6,12 +6,12 @@ import { features } from "@/lib/constants";
 
 export function Features() {
   return (
-    <section id="features" className="py-24 bg-gray-50">
+    <section id="features" className="py-24 bg-[#0a0a0a]">
       <Container>
         <SectionHeader
           eyebrow="Features"
-          title="Everything you need to succeed"
-          subtitle="Powerful features to help you launch faster, grow smarter, and scale effortlessly."
+          title="Everything you need to code faster"
+          subtitle="Powerful features designed to integrate seamlessly with your Todoist workflow."
         />
 
         {/* Features Grid */}
@@ -19,14 +19,14 @@ export function Features() {
           {features.map((feature) => {
             const Icon = getIcon(feature.icon);
             return (
-              <Card key={feature.title} hover>
-                <div className="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center mb-4">
-                  <Icon className="w-6 h-6 text-indigo-600" />
+              <Card key={feature.title} hover className="bg-[#111] border border-gray-800">
+                <div className="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center mb-4">
+                  <Icon className="w-6 h-6 text-purple-500" />
                 </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-2">
+                <h3 className="text-xl font-semibold text-white mb-2">
                   {feature.title}
                 </h3>
-                <p className="text-gray-600">{feature.description}</p>
+                <p className="text-gray-400">{feature.description}</p>
               </Card>
             );
           })}

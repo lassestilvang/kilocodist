@@ -18,13 +18,13 @@ export function Button({
 
   const variants = {
     primary:
-      "bg-indigo-600 text-white hover:bg-indigo-700 focus:ring-indigo-500",
+      "bg-purple-600 text-white hover:bg-purple-700 focus:ring-purple-500",
     secondary:
-      "bg-gray-100 text-gray-900 hover:bg-gray-200 focus:ring-gray-500",
+      "bg-gray-800 text-white hover:bg-gray-700 focus:ring-gray-500",
     outline:
-      "border-2 border-indigo-600 text-indigo-600 hover:bg-indigo-50 focus:ring-indigo-500",
+      "border-2 border-purple-600 text-purple-400 hover:bg-purple-500/10 focus:ring-purple-500",
     white:
-      "bg-white text-indigo-600 hover:bg-gray-100 focus:ring-white",
+      "bg-white text-purple-600 hover:bg-gray-100 focus:ring-white",
   };
 
   const sizes = {

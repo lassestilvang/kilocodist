@@ -3,10 +3,10 @@ import { logoCloud } from "@/lib/constants";
 
 export function LogoCloud() {
   return (
-    <section className="py-16 bg-white border-y border-gray-100">
+    <section className="py-16 bg-[#0a0a0a] border-y border-gray-800">
       <Container>
         <p className="text-center text-sm font-medium text-gray-500 mb-8">
-          Trusted by 5,000+ companies worldwide
+          Trusted by developers at leading companies
         </p>
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center justify-items-center">
           {logoCloud.map((company) => (
@@ -16,12 +16,12 @@ export function LogoCloud() {
             >
               {/* Logo placeholder - replace with actual logos */}
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 bg-gray-200 rounded-lg flex items-center justify-center">
-                  <span className="text-gray-500 font-bold text-xs">
+                <div className="w-8 h-8 bg-gray-800 rounded-lg flex items-center justify-center">
+                  <span className="text-gray-400 font-bold text-xs">
                     {company.charAt(0)}
                   </span>
                 </div>
-                <span className="text-gray-700 font-semibold text-sm hidden sm:block">
+                <span className="text-gray-400 font-semibold text-sm hidden sm:block">
                   {company}
                 </span>
               </div>

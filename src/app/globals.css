@@ -2,10 +2,23 @@
 
 :root {
   --font-inter: "Inter", system-ui, sans-serif;
+  
+  /* Dark theme colors inspired by kilo.ai and todoist */
+  --background-primary: #0a0a0a;
+  --background-secondary: #111111;
+  --background-tertiary: #1a1a1a;
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --accent-primary: #a855f7; /* Purple - kilo.ai inspired */
+  --accent-secondary: #e11d48; /* Rose red - todoist hint */
+  --border-color: #27272a;
 }
 
 body {
   font-family: var(--font-inter);
+  background-color: var(--background-primary);
+  color: var(--text-primary);
 }
 
 /* Smooth scroll behavior */
@@ -13,20 +26,49 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Custom scrollbar */
+/* Custom scrollbar for dark theme */
 ::-webkit-scrollbar {
   width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #f1f1f1;
+  background: var(--background-secondary);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #c1c1c1;
+  background: var(--border-color);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #a1a1a1;
+  background: var(--text-muted);
+}
+
+/* Dark mode utilities */
+.bg-dark-primary {
+  background-color: var(--background-primary);
+}
+
+.bg-dark-secondary {
+  background-color: var(--background-secondary);
+}
+
+.bg-dark-tertiary {
+  background-color: var(--background-tertiary);
+}
+
+.text-dark-primary {
+  color: var(--text-primary);
+}
+
+.text-dark-secondary {
+  color: var(--text-secondary);
+}
+
+.text-dark-muted {
+  color: var(--text-muted);
+}
+
+.border-dark {
+  border-color: var(--border-color);
 }

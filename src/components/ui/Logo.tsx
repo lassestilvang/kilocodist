@@ -6,12 +6,12 @@ interface LogoProps {
 }
 
 export function Logo({ variant = "dark" }: LogoProps) {
-  const textColor = variant === "light" ? "text-white" : "text-gray-900";
+  const textColor = variant === "light" ? "text-white" : "text-white";
 
   return (
     <Link href="/" className="flex items-center gap-2">
-      <div className="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
-        <span className="text-white font-bold text-lg">L</span>
+      <div className="w-8 h-8 bg-gradient-to-br from-purple-500 to-rose-500 rounded-lg flex items-center justify-center">
+        <span className="text-white font-bold text-lg">K</span>
       </div>
       <span className={`text-xl font-bold ${textColor}`}>{siteConfig.name}</span>
     </Link>

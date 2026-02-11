@@ -13,7 +13,7 @@ export function Card({ children, className = "", hover = false }: CardProps) {
 
   return (
     <div
-      className={`bg-white rounded-2xl shadow-sm border border-gray-100 p-6 ${hoverStyles} ${className}`}
+      className={`bg-[#111] rounded-2xl border border-gray-800 p-6 ${hoverStyles} ${className}`}
     >
       {children}
     </div>

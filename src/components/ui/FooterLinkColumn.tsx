@@ -19,7 +19,7 @@ export function FooterLinkColumn({ title, links }: FooterLinkColumnProps) {
           <li key={link.name}>
             <Link
               href={link.href}
-              className="text-gray-400 hover:text-white transition-colors text-sm"
+              className="text-gray-500 hover:text-white transition-colors text-sm"
             >
               {link.name}
             </Link>

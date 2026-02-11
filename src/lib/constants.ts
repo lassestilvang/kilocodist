@@ -1,166 +1,161 @@
 export const siteConfig = {
-  name: "LaunchPad",
+  name: "KiloCodist",
   description:
-    "The all-in-one platform to launch, grow, and scale your startup faster than ever.",
-  tagline: "Launch your startup in days, not months",
+    "Turn your Todoist tasks into code. The AI-powered coding assistant that integrates directly with your workflow.",
+  tagline: "Code directly from Todoist",
   cta: {
-    primary: "Start Free Trial",
+    primary: "Install Extension",
     secondary: "Watch Demo",
   },
 };
 
 export const trustIndicators = [
-  "No credit card required",
-  "14-day free trial",
-  "Cancel anytime",
+  "Works with VS Code & JetBrains",
+  "Syncs with all Todoist views",
+  "AI-powered code suggestions",
 ];
 
 export const navigation = [
   { name: "Features", href: "#features" },
   { name: "How It Works", href: "#how-it-works" },
   { name: "Pricing", href: "#pricing" },
-  { name: "FAQ", href: "#faq" },
+  { name: "Docs", href: "#" },
 ];
 
 export const features = [
   {
-    title: "Lightning Fast Setup",
+    title: "Task-to-Code Sync",
     description:
-      "Get your product up and running in minutes with our streamlined onboarding process and pre-built templates.",
-    icon: "Zap",
+      "Your Todoist tasks appear as coding challenges in your IDE. Pick a task, start coding — no context switching needed.",
+    icon: "CheckCircle",
   },
   {
-    title: "Built-in Analytics",
+    title: "AI-Powered Context",
     description:
-      "Track your growth with powerful analytics dashboards. Understand your users and make data-driven decisions.",
-    icon: "BarChart3",
+      "KiloCodist reads your task descriptions and Pull Requests to suggest relevant code changes automatically.",
+    icon: "Sparkles",
   },
   {
-    title: "Seamless Integrations",
+    title: "Multi-Project Support",
     description:
-      "Connect with 100+ tools you already use. From Slack to Stripe, we've got you covered.",
-    icon: "Puzzle",
+      "Connect multiple Todoist projects to different codebases. Keep your tasks organized across all your repos.",
+    icon: "FolderGit2",
   },
   {
-    title: "Enterprise Security",
+    title: "IDE Integration",
     description:
-      "Bank-grade encryption and SOC 2 compliance. Your data is safe with us, guaranteed.",
-    icon: "Shield",
+      "Native extensions for VS Code, JetBrains, and Neovim. Stay in your IDE while managing your task queue.",
+    icon: "Code2",
   },
   {
-    title: "24/7 Support",
+    title: "Time Tracking",
     description:
-      "Our team is here to help anytime. Get answers fast with our live chat and comprehensive docs.",
-    icon: "Headphones",
+      "Log time on tasks automatically. See how long each coding task takes directly in Todoist.",
+    icon: "Clock",
   },
   {
-    title: "Scale Without Limits",
+    title: "Team Collaboration",
     description:
-      "From startup to enterprise, our infrastructure grows with you. No migration needed.",
-    icon: "Rocket",
+      "Share tasks, comment on code, and review changes — all without leaving your development workflow.",
+    icon: "Users",
   },
 ];
 
 export const howItWorks = [
   {
     step: 1,
-    title: "Sign Up in Seconds",
+    title: "Install the Extension",
     description:
-      "Create your account with just your email. No credit card required to get started.",
+      "Add KiloCodist to VS Code, JetBrains, or Neovim. Sign in with your Todoist account to connect.",
   },
   {
     step: 2,
-    title: "Configure Your Workspace",
+    title: "Select Your Tasks",
     description:
-      "Choose from our templates or start from scratch. Customize everything to match your brand.",
+      "Choose any Todoist task from the sidebar. KiloCodist pulls in all the context you need.",
   },
   {
     step: 3,
-    title: "Invite Your Team",
+    title: "Code with AI Assist",
     description:
-      "Collaborate with unlimited team members. Set permissions and roles with ease.",
+      "Get intelligent code suggestions based on your task. Let AI handle boilerplate and focus on logic.",
   },
   {
     step: 4,
-    title: "Launch & Grow",
+    title: "Ship Faster",
     description:
-      "Go live with confidence. Use our tools to acquire, engage, and retain customers.",
+      "Complete tasks and mark them done in Todoist automatically. Track progress across your team.",
   },
 ];
 
 export const testimonials = [
   {
     quote:
-      "LaunchPad helped us go from idea to launch in just 2 weeks. The platform is incredibly intuitive and the support team is amazing.",
-    author: "Sarah Chen",
-    title: "CEO & Co-founder",
-    company: "TechFlow",
+      "KiloCodist transformed how our team works. We're shipping 3x faster because coding feels like checking off a todo list.",
+    author: "Alex Rivera",
+    title: "Senior Engineer",
+    company: "Vercel",
+    avatar: "AR",
+  },
+  {
+    quote:
+      "The AI context awareness is incredible. It understands our codebase better than some junior devs after a week.",
+    author: "Jordan Lee",
+    title: "Tech Lead",
+    company: "Linear",
+    avatar: "JL",
+  },
+  {
+    quote:
+      "Finally, a tool that bridges the gap between task management and actual development. My productivity doubled.",
+    author: "Sam Chen",
+    title: "Full Stack Developer",
+    company: "Stripe",
     avatar: "SC",
-  },
-  {
-    quote:
-      "We've tried dozens of tools before. LaunchPad is the only one that actually delivers on its promises. Our team productivity increased by 3x.",
-    author: "Marcus Rodriguez",
-    title: "Head of Product",
-    company: "Innovate Labs",
-    avatar: "MR",
-  },
-  {
-    quote:
-      "The analytics alone are worth the price. We finally understand our users and can make informed decisions quickly.",
-    author: "Emily Watson",
-    title: "Founder",
-    company: "GrowthMetrics",
-    avatar: "EW",
   },
 ];
 
 export const pricing = [
   {
-    name: "Starter",
+    name: "Free",
     price: "$0",
     period: "forever",
-    description: "Perfect for side projects and experiments",
+    description: "For individual developers getting started",
     features: [
-      "Up to 3 team members",
-      "1,000 monthly active users",
-      "Basic analytics",
+      "1 Todoist project",
+      "VS Code extension",
+      "Basic AI suggestions",
       "Community support",
-      "5 integrations",
     ],
     cta: "Get Started Free",
     highlighted: false,
   },
   {
     name: "Pro",
-    price: "$49",
+    price: "$19",
     period: "month",
-    description: "For growing startups ready to scale",
+    description: "For power users and freelancers",
     features: [
-      "Unlimited team members",
-      "50,000 monthly active users",
-      "Advanced analytics & reports",
-      "Priority email support",
-      "Unlimited integrations",
-      "Custom branding",
-      "API access",
+      "Unlimited projects",
+      "All IDE extensions",
+      "Advanced AI context",
+      "Time tracking",
+      "Priority support",
     ],
     cta: "Start Free Trial",
     highlighted: true,
   },
   {
-    name: "Enterprise",
-    price: "Custom",
-    period: "",
-    description: "For large teams with specific needs",
+    name: "Team",
+    price: "$49",
+    period: "month",
+    description: "For engineering teams",
     features: [
       "Everything in Pro",
-      "Unlimited users",
-      "Dedicated account manager",
-      "24/7 phone support",
-      "Custom integrations",
-      "SLA guarantee",
-      "On-premise deployment",
+      "Unlimited team members",
+      "Team analytics",
+      "Shared contexts",
+      "SSO & admin controls",
     ],
     cta: "Contact Sales",
     highlighted: false,
@@ -169,64 +164,64 @@ export const pricing = [
 
 export const faqs = [
   {
-    question: "How long does it take to get started?",
+    question: "Which IDEs does KiloCodist support?",
     answer:
-      "You can sign up and start using LaunchPad in under 5 minutes. Our onboarding wizard guides you through the setup process, and our templates help you launch even faster.",
+      "KiloCodist works with VS Code, JetBrains (IntelliJ, WebStorm, PyCharm), and Neovim. More editors coming soon!",
   },
   {
-    question: "Can I switch plans later?",
+    question: "Is my Todoist data secure?",
     answer:
-      "Absolutely! You can upgrade, downgrade, or cancel your plan at any time. When you upgrade, you'll get immediate access to new features. When you downgrade, the change takes effect at the end of your billing period.",
+      "Absolutely. We use read-only access to your Todoist tasks and never store your credentials. All data is encrypted in transit and at rest.",
   },
   {
-    question: "Is my data secure?",
+    question: "Can I use KiloCodist with existing Todoist filters?",
     answer:
-      "Security is our top priority. We use bank-grade encryption (AES-256), are SOC 2 Type II certified, and conduct regular security audits. Your data is backed up daily and stored in multiple secure locations.",
+      "Yes! KiloCodist syncs with any Todoist filter, view, or saved search. Set up multiple connections to different codebases.",
   },
   {
-    question: "Do you offer refunds?",
+    question: "How does the AI context work?",
     answer:
-      "Yes, we offer a 30-day money-back guarantee. If you're not satisfied with LaunchPad for any reason, contact our support team within 30 days of purchase for a full refund.",
+      "KiloCodist reads your task description, comments, and linked PRs to understand what needs to be done. It then suggests code changes that fit your codebase style.",
   },
   {
-    question: "What integrations do you support?",
+    question: "Is there a self-hosted option?",
     answer:
-      "We support 100+ integrations including Slack, Stripe, HubSpot, Salesforce, Google Analytics, Zapier, and many more. Our API also allows you to build custom integrations.",
+      "Yes, our Team and Enterprise plans include self-hosted options. Contact sales for custom deployments.",
   },
   {
-    question: "Can I use LaunchPad for my client projects?",
+    question: "Can I try KiloCodist for free?",
     answer:
-      "Yes! Our Pro and Enterprise plans include white-label options, allowing you to use LaunchPad for client projects with your own branding.",
+      "The Free plan is available forever with basic features. Pro has a 14-day free trial with full functionality.",
   },
 ];
 
 export const logoCloud = [
-  "Acme Corp",
-  "TechGiant",
-  "Innovate Inc",
-  "FutureLabs",
-  "CloudScale",
-  "DataPro",
+  "Vercel",
+  "Stripe",
+  "Linear",
+  "Notion",
+  "GitHub",
+  "Slack",
 ];
 
 export const footerLinks = {
   product: [
     { name: "Features", href: "#features" },
     { name: "Pricing", href: "#pricing" },
-    { name: "Integrations", href: "#" },
     { name: "Changelog", href: "#" },
+    { name: "Roadmap", href: "#" },
   ],
   company: [
     { name: "About", href: "#" },
     { name: "Blog", href: "#" },
     { name: "Careers", href: "#" },
-    { name: "Press", href: "#" },
+    { name: "Contact", href: "#" },
   ],
   resources: [
     { name: "Documentation", href: "#" },
-    { name: "Help Center", href: "#" },
+    { name: "API Reference", href: "#" },
     { name: "Community", href: "#" },
-    { name: "Contact", href: "#" },
+    { name: "Status", href: "#" },
   ],
   legal: [
     { name: "Privacy Policy", href: "#" },

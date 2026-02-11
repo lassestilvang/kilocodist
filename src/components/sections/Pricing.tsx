@@ -6,7 +6,7 @@ import { pricing } from "@/lib/constants";
 
 export function Pricing() {
   return (
-    <section id="pricing" className="py-24 bg-white">
+    <section id="pricing" className="py-24 bg-[#0a0a0a]">
       <Container>
         <SectionHeader
           eyebrow="Pricing"
@@ -21,14 +21,14 @@ export function Pricing() {
               key={plan.name}
               className={`relative rounded-2xl p-8 ${
                 plan.highlighted
-                  ? "bg-indigo-600 text-white ring-4 ring-indigo-600 ring-offset-4"
-                  : "bg-white border-2 border-gray-100"
+                  ? "bg-purple-600 text-white ring-4 ring-purple-600 ring-offset-4 ring-offset-[#0a0a0a]"
+                  : "bg-[#111] border border-gray-800"
               }`}
             >
               {/* Popular Badge */}
               {plan.highlighted && (
                 <div className="absolute -top-4 left-1/2 -translate-x-1/2">
-                  <span className="bg-yellow-400 text-gray-900 text-sm font-semibold px-4 py-1 rounded-full">
+                  <span className="bg-white text-purple-600 text-sm font-semibold px-4 py-1 rounded-full">
                     Most Popular
                   </span>
                 </div>
@@ -38,7 +38,7 @@ export function Pricing() {
               <div className="text-center mb-8">
                 <h3
                   className={`text-xl font-semibold ${
-                    plan.highlighted ? "text-white" : "text-gray-900"
+                    plan.highlighted ? "text-white" : "text-white"
                   }`}
                 >
                   {plan.name}
@@ -46,7 +46,7 @@ export function Pricing() {
                 <div className="mt-4 flex items-baseline justify-center gap-1">
                   <span
                     className={`text-5xl font-bold ${
-                      plan.highlighted ? "text-white" : "text-gray-900"
+                      plan.highlighted ? "text-white" : "text-white"
                     }`}
                   >
                     {plan.price}
@@ -54,7 +54,7 @@ export function Pricing() {
                   {plan.period && (
                     <span
                       className={`text-lg ${
-                        plan.highlighted ? "text-indigo-200" : "text-gray-500"
+                        plan.highlighted ? "text-purple-200" : "text-gray-400"
                       }`}
                     >
                       /{plan.period}
@@ -63,7 +63,7 @@ export function Pricing() {
                 </div>
                 <p
                   className={`mt-2 text-sm ${
-                    plan.highlighted ? "text-indigo-200" : "text-gray-500"
+                    plan.highlighted ? "text-purple-200" : "text-gray-400"
                   }`}
                 >
                   {plan.description}
@@ -76,18 +76,18 @@ export function Pricing() {
                   <li key={feature} className="flex items-start gap-3">
                     <div
                       className={`mt-0.5 w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 ${
-                        plan.highlighted ? "bg-indigo-500" : "bg-indigo-100"
+                        plan.highlighted ? "bg-white" : "bg-purple-500"
                       }`}
                     >
                       <Check
                         className={`w-3 h-3 ${
-                          plan.highlighted ? "text-white" : "text-indigo-600"
+                          plan.highlighted ? "text-purple-600" : "text-white"
                         }`}
                       />
                     </div>
                     <span
                       className={
-                        plan.highlighted ? "text-indigo-100" : "text-gray-600"
+                        plan.highlighted ? "text-white" : "text-gray-300"
                       }
                     >
                       {feature}
